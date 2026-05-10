@@ -8,5 +8,6 @@ aboutMe = {
 }
 ```
 
-My Links : [My Portfolio](https://hiomgupta.github.io/Portfolio/)
+My Links : [My Portfolio](https://omfolio.framer.website/)
+
 
