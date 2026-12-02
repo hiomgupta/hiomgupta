@@ -5,8 +5,8 @@ aboutMe = {
                                                                                                                     .--.
                                                                                                                    |o_o |  
     Name      : "Om Gupta",                                                                                        |:_/ |
-    Interests :["Design", "Development","Programming", "Machine Learning", "Filmmaking"],                         //   \ \
-    Languages :["Python","C++","HTML","JavaScript","MATLAB"],                                                    (|     | )
+    Interests :["Design",  "Data Engineering", "Development", "Machine Learning", "Filmmaking"],                         //   \ \
+    Languages :["Python","SQL","C++","HTML","JavaScript"],                                                    (|     | )
                                                                                                                 /'\_   _/`\
     }                                                                                                           \___)=(___/
 
